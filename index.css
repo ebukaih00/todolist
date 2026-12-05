@@ -1,6 +1,5 @@
 *{
     box-sizing: border-box;
-    margin: 0px;
 }
 
 body{
@@ -11,9 +10,6 @@ body{
     margin-top: 50px;
     background-color: beige ;
 }
-
-
-
 
 .container{
     display: flex;
