@@ -20,8 +20,8 @@ body{
     padding: 16px;
     width: 383px;
     height: 650px;
-    gap: 24px;
-    font-family: "IBM Plex Sans", sans-serif;
+    gap: 16px;
+    font-family: "IBM Plex Sans", sans-serif; 
     border: 1px solid #CBBBB6;
     border-radius: 4px;
     
